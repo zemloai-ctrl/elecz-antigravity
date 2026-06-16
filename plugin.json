@@ -1,0 +1,8 @@
+{
+  "name": "elecz",
+  "version": "1.0.0",
+  "description": "Real-time electricity prices, cheapest hours, and contract comparisons across 100+ zones in 40+ countries. Covers Europe, North America, Oceania, Asia, and Africa. No auth required.",
+  "author": "Zemlo AI / SKA Trading Oy",
+  "homepage": "https://elecz.com",
+  "license": "MIT"
+}
