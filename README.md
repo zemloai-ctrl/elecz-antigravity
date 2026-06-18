@@ -7,7 +7,7 @@ Covers Europe, North America (US, CA, MX), Oceania (AU, NZ), Asia (JP, KR, PH), 
 ## Install
 
 ```bash
-agy plugins install https://github.com/zemloai-ctrl/elecz-api
+agy plugins install https://github.com/zemloai-ctrl/elecz-antigravity
 ```
 
 ## What it does
