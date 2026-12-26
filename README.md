@@ -1,13 +1,15 @@
 # Elecz — Electricity Price Signal for Antigravity CLI
 
-Real-time electricity prices, cheapest hours, and contract comparisons across **100+ zones in 40+ countries**. No API key required.
+Real-time electricity prices across **100+ zones in 40+ countries**, cheapest hours where available, and household electricity contract comparison in supported markets. No API key required.
 
 Covers Europe, North America (US, CA, MX), Oceania (AU, NZ), Asia (JP, KR, PH), and Africa (ZA).
+
+Contract comparison: Finland (FI), Sweden (SE1–SE4, partial coverage), Italy (IT, partial coverage), and Australia (AU, postcode required). Australian free-electricity hours come from retail contract terms, not wholesale spot-price forecasts.
 
 ## Install
 
 ```bash
-agy plugins install https://github.com/zemloai-ctrl/elecz-antigravity
+agy plugin install https://github.com/zemloai-ctrl/elecz-antigravity
 ```
 
 ## What it does
