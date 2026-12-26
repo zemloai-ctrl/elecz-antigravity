@@ -4,7 +4,7 @@ Real-time electricity prices across **100+ zones in 40+ countries**, cheapest ho
 
 Covers Europe, North America (US, CA, MX), Oceania (AU, NZ), Asia (JP, KR, PH), and Africa (ZA).
 
-Contract comparison: Finland (FI), Sweden (SE1–SE4, partial coverage), Italy (IT, partial coverage), and Australia (AU, postcode required). Australian free-electricity hours come from retail contract terms, not wholesale spot-price forecasts.
+Contract comparison: Finland, Sweden, Italy and Australia. Australian free-electricity hours come from retail contract terms, not wholesale spot-price forecasts.
 
 ## Install
 
